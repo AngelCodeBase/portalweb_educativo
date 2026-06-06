@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Agronómico y Técnico Salesiano</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo iatesa.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo_container">
+                <img src="img/logo iatesa.png" alt="Logo IATESA" class="logo_img">
+                <h1 class="logo">IATESA</h1>
+            </div>
+
+            <label class="label_hamburguesa" for="menu_hamburguesa">
+                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="list_icon" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+                </svg>
+            </label>
+
+            <input type="checkbox" id="menu_hamburguesa">
+
+            <ul class="ul_links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#docentes">Docentes</a></li>
+                <li><a href="#estudiantes">Estudiantes</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenidos a IATESA</h2>
+
+            <div class="carrusel_wrapper">
+                <input type="radio" name="slider" id="slide1" checked>
+                <input type="radio" name="slider" id="slide2">
+                <input type="radio" name="slider" id="slide3">
+
+                <div class="slides">
+                    <div class="slide">
+                        <img src="img/iatesa.jpg" alt="Institución Educativa">
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1000&auto=format&fit=crop&q=80" alt="Laboratorios Avanzados">
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1000&auto=format&fit=crop&q=80" alt="Estudiantes IATESA">
+                    </div>
+                </div>
+
+                <div class="carrusel_controles">
+                    <label for="slide1"></label>
+                    <label for="slide2"></label>
+                    <label for="slide3"></label>
+                </div>
+            </div>
+
+            <p class="bienvenida_p">
+                El Instituto Agronómico y Técnico Salesiano (IATESA) es una institución educativa comprometida profundamente con la formación académica, técnica, científica y humana de sus estudiantes. Inspirados en el sistema preventivo de Don Bosco, buscamos potenciar las habilidades técnicas y los valores éticos necesarios para formar ciudadanos ejemplares y profesionales de alta competitividad.
+            </p>
+
+            <div class="identidad_grid">
+                <article>
+                    <div class="identidad_header">
+                        <svg class="identidad_icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                        <h3>Misión</h3>
+                    </div>
+                    <p>
+                        Evangelizar educando y educar evangelizando, uniendo indisolublemente el saber con el hacer. Formamos jóvenes líderes, innovadores y capaces de transformar positivamente la sociedad mediante una educación integral y de calidad, promoviendo de manera activa el cuidado del medio ambiente, la responsabilidad social y el uso ético y responsable de las nuevas tecnologías.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="identidad_header">
+                        <svg class="identidad_icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                        <h3>Visión</h3>
+                    </div>
+                    <p>
+                        Ser un instituto de referencia nacional e internacional líder en las áreas agronómica, tecnológica y técnica. Nos proyectamos como una comunidad educativa pastoral de vanguardia, con una enseñanza basada en sólidos valores humanos y cristianos, donde el joven sea el verdadero protagonista de su propia realización personal y profesional, brindando una atención preferencial a los sectores más vulnerables.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="identidad_header">
+                        <svg class="identidad_icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <h3>Valores</h3>
+                    </div>
+                    <ul class="valores_lista">
+                        <li><strong>Responsabilidad:</strong> Compromiso ético con el deber y la excelencia técnica.</li>
+                        <li><strong>Solidaridad:</strong> Acompañamiento cercano hacia los sectores más vulnerables.</li>
+                        <li><strong>Innovación:</strong> Evolución científica constante adaptada al cambio tecnológico.</li>
+                        <li><strong>Integridad:</strong> Comportamiento transparente basado en la fe cristiana.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="docentes">
+            <div class="tarjeta_institucional_completa">
+                
+                <div class="intro_grid_seccion">
+                    <div class="layout_info_lado">
+                        <h2>Docentes</h2>
+                        <h3>Información General</h3>
+                        <p>
+                            Nuestro personal docente está integrado por profesionales altamente calificados, ingenieros y especialistas apasionados por la enseñanza moderna y de calidad. Nos enfocamos en metodologías de aprendizaje activo, donde cada profesor actúa como un mentor que guía al estudiante hacia el descubrimiento técnico y el pensamiento crítico.
+                        </p>
+                    </div>
+                    <div class="layout_imagen_lado">
+                        <img src="img/docente.jpg" alt="Docentes IATESA">
+                    </div>
+                </div>
+
+                <hr class="divisor_seccion">
+
+                <div class="sub_tarjetas_seccion">
+                    <h3>Funciones Principales</h3>
+                    <div class="grid_tarjetas_internas">
+                        
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/planificación.jpg" alt="Planificación Académica">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Planificación Académica</h4>
+                                <p>Diseñar planes curriculares innovadores adaptados a las exigencias tecnológicas de hoy.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/docencia.jpg" alt="Docencia Técnica">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Docencia Técnica</h4>
+                                <p>Guiar de manera práctica y teórica las asignaturas y los laboratorios especializados.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/evaluacion.jpg" alt="Evaluación Integral">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Evaluación Integral</h4>
+                                <p>Aplicar un seguimiento continuo para asegurar el desarrollo óptimo de competencias.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/acompañamientos.jpg" alt="Acompañamiento Estudiantil">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Acompañamiento</h4>
+                                <p>Ofrecer tutorías académicas y guía humana constante dentro de la visión salesiana.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="sub_tarjetas_seccion">
+                    <h3>Beneficios Institucionales</h3>
+                    <div class="grid_tarjetas_internas">
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/programacion movil.jpg" alt="Capacitación Continua">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Capacitación Continua</h4>
+                                <p>Programas permanentes de actualización pedagógica y tecnológica con la industria.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/redes y computadoras.jpg" alt="Recursos Avanzados">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Recursos Avanzados</h4>
+                                <p>Infraestructura moderna, laboratorios de redes y herramientas multimedia de última generación.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&auto=format&fit=crop&q=60" alt="Desarrollo Humano">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Desarrollo Humano</h4>
+                                <p>Planes de carrera estables y un ambiente de trabajo colaborativo basado en el respeto mutuo.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="estudiantes">
+            <div class="tarjeta_institucional_completa">
+                
+                <div class="intro_grid_seccion layout_invertido">
+                    <div class="layout_info_lado">
+                        <h2>Estudiantes</h2>
+                        <h3>Información Académica</h3>
+                        <p>
+                            Ofrecemos programas educativos constantemente actualizados y estrechamente orientados a responder a las necesidades reales del mercado laboral contemporáneo. Los estudiantes combinan la rigurosidad científica con intensas horas prácticas de laboratorio para egresar listos para el éxito.
+                        </p>
+                    </div>
+                    <div class="layout_imagen_lado">
+                        <img src="img/estudiantes.jpg" alt="Estudiantes IATESA">
+                    </div>
+                </div>
+
+                <hr class="divisor_seccion">
+
+                <div class="sub_tarjetas_seccion">
+                    <h3>Servicios Estudiantiles</h3>
+                    <div class="grid_tarjetas_internas">
+                        
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/biblioteca.jpg" alt="Biblioteca Física y Digital">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Biblioteca Física y Digital</h4>
+                                <p>Un vasto catálogo de literatura técnica, científica y académica de libre acceso.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/laboratorio.jpg" alt="Laboratorios Especializados">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Laboratorios Especializados</h4>
+                                <p>Espacios de experimentación equipados con tecnología de punta para informática y redes.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=500&auto=format&fit=crop&q=60" alt="Orientación Integral">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Orientación Integral</h4>
+                                <p>Un equipo multidisciplinar enfocado en el bienestar emocional y el éxito escolar del alumno.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/programacion movil.jpg" alt="Plataformas Educativas">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Plataformas Educativas</h4>
+                                <p>Aulas virtuales interactivas disponibles las 24 horas para potenciar el autoaprendizaje.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="sub_tarjetas_seccion">
+                    <h3>Actividades Extracurriculares</h3>
+                    <div class="grid_tarjetas_internas">
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500&auto=format&fit=crop&q=60" alt="Clubes de Deportes">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Clubes de Deportes</h4>
+                                <p>Torneos de baloncesto, voleibol y fútbol que fomentan la salud física y el trabajo en equipo.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?w=500&auto=format&fit=crop&q=60" alt="Expresiones Culturales">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Expresiones Culturales</h4>
+                                <p>Grupos de música, teatro y coros que enriquecen la sensibilidad artística e institucional.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/programming.jpg" alt="Eventos Tecnológicos">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Eventos Tecnológicos</h4>
+                                <p>Ferias de ciencias, hackatones y olimpiadas de programación organizadas anualmente.</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta_icono_foto">
+                            <div class="img_tarjeta_wrapper">
+                                <img src="img/comunitario.jpg" alt="Proyectos Comunitarios">
+                            </div>
+                            <div class="contenido_tarjeta_interna">
+                                <h4>Proyectos Comunitarios</h4>
+                                <p>Actividades de voluntariado y extensión que impactan positivamente en nuestra comunidad.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="cursos_seccion">
+            <h2>Cursos Disponibles</h2>
+            <div class="cursos_grid">
+                <article>
+                    <img src="img/programming.jpg" alt="Programación Web" class="curso_img">
+                    <h3>Programación Web</h3>
+                    <p>Aprende el desarrollo de páginas y aplicaciones web modernas empleando las tecnologías más demandadas del mercado internacional.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 4 meses</p>
+                        <p><strong>Modalidad:</strong> Presencial</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+
+                <article>
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&auto=format&fit=crop&q=60" alt="Diseño de Sistemas" class="curso_img">
+                    <h3>Diseño de Sistemas</h3>
+                    <p>Domina el análisis de requerimientos, modelado de arquitecturas y diseño conceptual de soluciones informáticas eficientes.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 4 meses</p>
+                        <p><strong>Modalidad:</strong> Presencial</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+
+                <article>
+                    <img src="img/database.jpg" alt="Base de Datos" class="curso_img">
+                    <h3>Base de Datos</h3>
+                    <p>Descubre los fundamentos del diseño, normalización y la gestión eficiente de la información mediante lenguajes estructurados.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 3 meses</p>
+                        <p><strong>Modalidad:</strong> Mixta</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+
+                <article>
+                    <img src="img/redes y computadoras.jpg" alt="Redes de Computadoras" class="curso_img">
+                    <h3>Redes de Computadoras</h3>
+                    <p>Configuración, enrutamiento y administración de infraestructuras de red físicas y simuladas bajo estándares profesionales.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 4 meses</p>
+                        <p><strong>Modalidad:</strong> Presencial</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+
+                <article>
+                    <img src="img/programacion movil.jpg" alt="Programación Móvil" class="curso_img">
+                    <h3>Programación Móvil</h3>
+                    <p>Aprende a maquetar y programar aplicaciones móviles intuitivas para sistemas operativos líderes en dispositivos actuales.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 4 meses</p>
+                        <p><strong>Modalidad:</strong> Virtual</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+
+                <article>
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&auto=format&fit=crop&q=60" alt="Ofimática" class="curso_img">
+                    <h3>Ofimática</h3>
+                    <p>Manejo avanzado y profesional de suites de oficina electrónicas para optimizar la administración y reportes de datos.</p>
+                    <div class="curso_meta">
+                        <p><strong>Duración:</strong> 2 meses</p>
+                        <p><strong>Modalidad:</strong> Virtual</p>
+                    </div>
+                    <a href="#" class="btn_curso">Ver curso</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="inscripcion">
+            <h2>Formulario de Inscripción</h2>
+            <form>
+                <input type="text" placeholder="Nombre" required>
+                <input type="text" placeholder="Apellido" required>
+                <input type="text" placeholder="Cédula" required>
+                <input type="date" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <input type="tel" placeholder="Teléfono" required>
+                <input type="text" placeholder="Dirección Completa" required>
+
+                <select required>
+                    <option value="" disabled selected>Seleccione un curso de su interés</option>
+                    <option>Programación Web</option>
+                    <option>Diseño de Sistemas</option>
+                    <option>Base de Datos</option>
+                    <option>Redes de Computadoras</option>
+                    <option>Programación Móvil</option>
+                    <option>Ofimática</option>
+                </select>
+
+                <select required>
+                    <option value="" disabled selected>Seleccione la modalidad de estudio</option>
+                    <option>Presencial</option>
+                    <option>Virtual</option>
+                    <option>Mixta</option>
+                </select>
+
+                <div class="radio_group">
+                    <label><input type="radio" name="sexo" value="M"> Masculino</label>
+                    <label><input type="radio" name="sexo" value="F"> Femenino</label>
+                </div>
+
+                <label class="checkbox_label">
+                    <input type="checkbox" required>
+                    Acepto los términos, condiciones y políticas de privacidad institucionales
+                </label>
+
+                <textarea placeholder="Escriba aquí comentarios adicionales o dudas sobre el proceso de selección..."></textarea>
+                <button type="submit">Enviar Inscripción</button>
+            </form>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto_container">
+                
+                <div class="contacto_datos">
+                    <div class="dato_item">
+                        <svg class="contacto_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <p><strong>Dirección:</strong> Avenida Pedro A. Rivera, La Vega, República Dominicana.</p>
+                    </div>
+                    <div class="dato_item">
+                        <svg class="contacto_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <p><strong>Teléfono:</strong> (809) 242-6059</p>
+                    </div>
+                    <div class="dato_item">
+                        <svg class="contacto_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <p><strong>Correo Electrónico:</strong> info@iatesa.edu.do</p>
+                    </div>
+                    <div class="dato_item">
+                        <svg class="contacto_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <p><strong>Horario de Atención:</strong> Lunes a Viernes de 8:00 AM a 4:00 PM.</p>
+                    </div>
+                </div>
+
+                <div class="contacto_redes">
+                    <h3>Nuestras Redes Sociales</h3>
+                    <p>Síguenos en nuestras plataformas oficiales para mantenerte actualizado con el acontecer escolar.</p>
+                    
+                    <div class="redes_iconos_grid">
+                        <a href="https://facebook.com" target="_blank" class="red_link fb" title="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="red_link ig" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="red_link yt" title="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Instituto Agronómico y Técnico Salesiano (IATESA)</p>
+        <p>Todos los derechos reservados. Desarrollado como Portal Informativo Escolar.</p>
+        <p>info@iatesa.edu.do | (809) 242-6059 | La Vega, R.D.</p>
+    </footer>
+
+</body>
+</html>
